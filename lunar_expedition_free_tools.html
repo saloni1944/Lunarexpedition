@@ -1,0 +1,302 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+.wrap { padding: 1rem 0; }
+.phase-label { font-size: 11px; font-weight: 500; padding: 3px 10px; border-radius: 20px; display: inline-block; margin-bottom: 14px; }
+.pl-explore { background: #E6F1FB; color: #0C447C; }
+.pl-plan { background: #EEEDFE; color: #3C3489; }
+.pl-build { background: #E1F5EE; color: #085041; }
+.pl-ethics { background: #FBEAF0; color: #72243E; }
+.section { margin-bottom: 2rem; }
+.section-title { font-size: 15px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 10px; }
+.tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+.tool-card { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 14px; cursor: pointer; transition: border-color 0.15s; }
+.tool-card:hover { border-color: var(--color-border-secondary); }
+.tool-card.open { border-color: var(--color-border-primary); }
+.tool-top { display: flex; align-items: flex-start; gap: 10px; }
+.tool-icon { width: 36px; height: 36px; border-radius: var(--border-radius-md); display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0; }
+.ic-blue { background: #E6F1FB; }
+.ic-purple { background: #EEEDFE; }
+.ic-green { background: #E1F5EE; }
+.ic-amber { background: #FAEEDA; }
+.ic-pink { background: #FBEAF0; }
+.tool-info { flex: 1; }
+.tool-name { font-size: 13px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 2px; }
+.tool-tagline { font-size: 11px; color: var(--color-text-secondary); }
+.tool-detail { display: none; margin-top: 12px; padding-top: 12px; border-top: 0.5px solid var(--color-border-tertiary); }
+.tool-card.open .tool-detail { display: block; }
+.detail-item { font-size: 12px; color: var(--color-text-secondary); margin-bottom: 6px; line-height: 1.5; }
+.detail-item strong { color: var(--color-text-primary); font-weight: 500; }
+.tag { font-size: 10px; padding: 2px 7px; border-radius: 10px; font-weight: 500; display: inline-block; margin: 2px 2px 0 0; }
+.tag-free { background: #E1F5EE; color: #085041; }
+.tag-browser { background: #E6F1FB; color: #0C447C; }
+.tag-download { background: #FAEEDA; color: #633806; }
+.tag-nasa { background: #EEEDFE; color: #3C3489; }
+.tag-collab { background: #FBEAF0; color: #72243E; }
+.tool-link { display: inline-block; margin-top: 8px; font-size: 12px; color: var(--color-text-info); text-decoration: none; }
+.lesson-tie { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 8px 10px; margin-top: 8px; font-size: 11px; color: var(--color-text-secondary); }
+.lesson-tie strong { color: var(--color-text-primary); font-weight: 500; }
+</style>
+<div class="wrap">
+
+<div class="section">
+  <span class="phase-label pl-explore">Phase A — Explore the Moon</span>
+  <p class="section-title">Visualisation & mapping</p>
+  <div class="tools-grid">
+
+    <div class="tool-card" onclick="this.classList.toggle('open')">
+      <div class="tool-top">
+        <div class="tool-icon ic-blue">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7" stroke="#185FA5" stroke-width="1.2"/><ellipse cx="9" cy="9" rx="3.5" ry="7" stroke="#185FA5" stroke-width="1"/><line x1="2" y1="9" x2="16" y2="9" stroke="#185FA5" stroke-width="1"/></svg>
+        </div>
+        <div class="tool-info">
+          <div class="tool-name">NASA Moon Trek</div>
+          <div class="tool-tagline">Real lunar surface in your browser</div>
+        </div>
+      </div>
+      <div class="tool-detail">
+        <div class="detail-item"><strong>What it does:</strong> Interactive 2D/3D map of the Moon using real NASA satellite data. Measure distances between craters, analyse terrain elevation, check sunlight conditions at any point.</div>
+        <div class="detail-item"><strong>Lesson use:</strong> Students pick a landing site, justify it with slope + sunlight data, screenshot and present. Ties directly into mission planning budgeting.</div>
+        <div><span class="tag tag-free">100% free</span><span class="tag tag-browser">browser</span><span class="tag tag-nasa">NASA official</span></div>
+        <div class="lesson-tie"><strong>Best for:</strong> Landing site selection activity — pairs with budget tracker App II</div>
+        <a class="tool-link" href="https://trek.nasa.gov/moon/" target="_blank">trek.nasa.gov/moon →</a>
+      </div>
+    </div>
+
+    <div class="tool-card" onclick="this.classList.toggle('open')">
+      <div class="tool-top">
+        <div class="tool-icon ic-purple">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7" stroke="#534AB7" stroke-width="1.2"/><circle cx="9" cy="9" r="2.5" fill="#534AB7" opacity=".3"/><line x1="9" y1="2" x2="9" y2="6" stroke="#534AB7" stroke-width="1" stroke-linecap="round"/><line x1="14.5" y1="6" x2="11" y2="8" stroke="#534AB7" stroke-width="1" stroke-linecap="round"/></svg>
+        </div>
+        <div class="tool-info">
+          <div class="tool-name">NASA Eyes on the Solar System</div>
+          <div class="tool-tagline">Fly alongside real NASA missions</div>
+        </div>
+      </div>
+      <div class="tool-detail">
+        <div class="detail-item"><strong>What it does:</strong> 3D real-time simulation of every NASA mission ever flown. Students can fly to the Moon, watch Apollo trajectories replay, and explore the Artemis programme live.</div>
+        <div class="detail-item"><strong>Lesson use:</strong> Mission briefing opener — "fly" to the Moon together as a class, identify landing zones, discuss what Artemis astronauts will see.</div>
+        <div><span class="tag tag-free">100% free</span><span class="tag tag-browser">browser + app</span><span class="tag tag-nasa">NASA official</span></div>
+        <div class="lesson-tie"><strong>Best for:</strong> Opening hook for any lunar session — high wow factor</div>
+        <a class="tool-link" href="https://eyes.nasa.gov/apps/solar-system/" target="_blank">eyes.nasa.gov →</a>
+      </div>
+    </div>
+
+    <div class="tool-card" onclick="this.classList.toggle('open')">
+      <div class="tool-top">
+        <div class="tool-icon ic-green">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7" stroke="#3B6D11" stroke-width="1.2"/><path d="M5 9 Q9 4 13 9 Q9 14 5 9Z" fill="#3B6D11" opacity=".25" stroke="#3B6D11" stroke-width="0.8"/></svg>
+        </div>
+        <div class="tool-info">
+          <div class="tool-name">Stellarium Web</div>
+          <div class="tool-tagline">Planetarium in the browser</div>
+        </div>
+      </div>
+      <div class="tool-detail">
+        <div class="detail-item"><strong>What it does:</strong> Open-source planetarium showing the sky in real time. Students can simulate what the Moon looks like from a lunar base, track Earth phases, check solar illumination angles.</div>
+        <div class="detail-item"><strong>Lesson use:</strong> "What would the sky look like from your chosen landing site?" — students set location to lunar coordinates and describe what they'd see.</div>
+        <div><span class="tag tag-free">100% free</span><span class="tag tag-browser">browser + desktop</span></div>
+        <div class="lesson-tie"><strong>Best for:</strong> Environmental storytelling in the Escape Room game lesson</div>
+        <a class="tool-link" href="https://stellarium-web.org/" target="_blank">stellarium-web.org →</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section">
+  <span class="phase-label pl-plan">Phase B — Plan the Mission</span>
+  <p class="section-title">Mission design & physics</p>
+  <div class="tools-grid">
+
+    <div class="tool-card" onclick="this.classList.toggle('open')">
+      <div class="tool-top">
+        <div class="tool-icon ic-amber">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 2 L11 8 L17 8 L12.5 11.5 L14 17 L9 13.5 L4 17 L5.5 11.5 L1 8 L7 8Z" stroke="#854F0B" stroke-width="1" fill="#FAEEDA"/></svg>
+        </div>
+        <div class="tool-info">
+          <div class="tool-name">missionplanner.space</div>
+          <div class="tool-tagline">Orbital mechanics in 3D, free</div>
+        </div>
+      </div>
+      <div class="tool-detail">
+        <div class="detail-item"><strong>What it does:</strong> Browser-based orbital mechanics simulator. Plan lunar transfers, calculate delta-v (fuel budget), simulate Hohmann orbits and trajectories — no download needed.</div>
+        <div class="detail-item"><strong>Lesson use:</strong> Students calculate how much fuel their mission needs to reach the Moon. Links directly to the budget tracker project — "your delta-v budget IS your cost."</div>
+        <div><span class="tag tag-free">100% free</span><span class="tag tag-browser">browser</span></div>
+        <div class="lesson-tie"><strong>Best for:</strong> Budget tracker + expenditure calculations activity</div>
+        <a class="tool-link" href="https://missionplanner.space/" target="_blank">missionplanner.space →</a>
+      </div>
+    </div>
+
+    <div class="tool-card" onclick="this.classList.toggle('open')">
+      <div class="tool-top">
+        <div class="tool-icon ic-blue">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="3" y="10" width="5" height="6" rx="1" stroke="#185FA5" stroke-width="1"/><path d="M5.5 10 L9 3 L12.5 10" stroke="#185FA5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><line x1="9" y1="3" x2="9" y2="1" stroke="#185FA5" stroke-width="1" stroke-linecap="round"/></svg>
+        </div>
+        <div class="tool-info">
+          <div class="tool-name">Kerbal Space Program (free demo)</div>
+          <div class="tool-tagline">Build rockets, reach the Moon</div>
+        </div>
+      </div>
+      <div class="tool-detail">
+        <div class="detail-item"><strong>What it does:</strong> Physics-based rocket building and space mission sim. Students design a spacecraft, try to land it on the Mun (the game's Moon), fail, understand why, iterate. Real orbital physics.</div>
+        <div class="detail-item"><strong>Lesson use:</strong> Team challenge — each group gets a "budget" of parts. Who can land on the Mun most efficiently? Losers analyse what went wrong (engineering post-mortem).</div>
+        <div><span class="tag tag-free">demo free</span><span class="tag tag-download">download</span></div>
+        <div class="lesson-tie"><strong>Best for:</strong> Expenditure + trade-off decision making ("fuel vs payload")</div>
+        <a class="tool-link" href="https://www.kerbalspaceprogram.com/" target="_blank">kerbalspaceprogram.com →</a>
+      </div>
+    </div>
+
+    <div class="tool-card" onclick="this.classList.toggle('open')">
+      <div class="tool-top">
+        <div class="tool-icon ic-purple">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="3" stroke="#534AB7" stroke-width="1.2"/><path d="M9 2 A7 7 0 0 1 16 9" stroke="#534AB7" stroke-width="1" stroke-linecap="round" fill="none" stroke-dasharray="2 1.5"/><path d="M9 16 A7 7 0 0 1 2 9" stroke="#534AB7" stroke-width="1" stroke-linecap="round" fill="none" stroke-dasharray="2 1.5"/></svg>
+        </div>
+        <div class="tool-info">
+          <div class="tool-name">LPI Computational Tools</div>
+          <div class="tool-tagline">NASA-grade lunar calculators</div>
+        </div>
+      </div>
+      <div class="tool-detail">
+        <div class="detail-item"><strong>What it does:</strong> A suite of browser tools from the Lunar & Planetary Institute — crater size calculators, lunar season calculators (sunlight timing), distance between landing sites, slope analysis.</div>
+        <div class="detail-item"><strong>Lesson use:</strong> Students calculate crater sizes from an impact (fun intro), then use the season calculator to find the best landing window for their mission based on sunlight and temperature.</div>
+        <div><span class="tag tag-free">100% free</span><span class="tag tag-browser">browser</span><span class="tag tag-nasa">NASA affiliated</span></div>
+        <div class="lesson-tie"><strong>Best for:</strong> Mission planning session — "When do we land and why?"</div>
+        <a class="tool-link" href="https://www.lpi.usra.edu/lunar/tools/" target="_blank">lpi.usra.edu/lunar/tools →</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section">
+  <span class="phase-label pl-build">Phase C — Build & Document</span>
+  <p class="section-title">Collaboration, design & presentation</p>
+  <div class="tools-grid">
+
+    <div class="tool-card" onclick="this.classList.toggle('open')">
+      <div class="tool-top">
+        <div class="tool-icon ic-green">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="4" width="14" height="10" rx="2" stroke="#3B6D11" stroke-width="1.1"/><line x1="6" y1="4" x2="6" y2="14" stroke="#3B6D11" stroke-width="0.8"/><line x1="2" y1="9" x2="16" y2="9" stroke="#3B6D11" stroke-width="0.8"/></svg>
+        </div>
+        <div class="tool-info">
+          <div class="tool-name">Google Slides / Canva</div>
+          <div class="tool-tagline">Mission brief deck + infographics</div>
+        </div>
+      </div>
+      <div class="tool-detail">
+        <div class="detail-item"><strong>What it does:</strong> Students create a mission brief presentation — landing site rationale, budget breakdown, crew roles, risk assessment. Canva has free space-themed templates.</div>
+        <div class="detail-item"><strong>Lesson use:</strong> Final deliverable — "pitch your mission to the committee." Judges (other students) score on feasibility, budget, and safety.</div>
+        <div><span class="tag tag-free">free tier</span><span class="tag tag-browser">browser</span><span class="tag tag-collab">collaborative</span></div>
+        <div class="lesson-tie"><strong>Best for:</strong> Capstone presentation layer — ties to the travel blogger multi-page site</div>
+        <a class="tool-link" href="https://www.canva.com/education/" target="_blank">canva.com/education →</a>
+      </div>
+    </div>
+
+    <div class="tool-card" onclick="this.classList.toggle('open')">
+      <div class="tool-top">
+        <div class="tool-icon ic-amber">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="3" y="3" width="5" height="5" rx="1" fill="#FAEEDA" stroke="#854F0B" stroke-width="1"/><rect x="10" y="3" width="5" height="5" rx="1" fill="#FAEEDA" stroke="#854F0B" stroke-width="1"/><rect x="3" y="10" width="5" height="5" rx="1" fill="#FAEEDA" stroke="#854F0B" stroke-width="1"/><rect x="10" y="10" width="5" height="5" rx="1" fill="#FAEEDA" stroke="#854F0B" stroke-width="1"/></svg>
+        </div>
+        <div class="tool-info">
+          <div class="tool-name">Google Sheets (budget tracker)</div>
+          <div class="tool-tagline">Live mission expenditure spreadsheet</div>
+        </div>
+      </div>
+      <div class="tool-detail">
+        <div class="detail-item"><strong>What it does:</strong> Free collaborative spreadsheet. Students build a lunar mission budget — fuel, life support, comms, crew, contingency. Shared in real time across the class.</div>
+        <div class="detail-item"><strong>Lesson use:</strong> Each team manages a fictional $500M budget. As instructors introduce "problems" mid-session (solar storm, equipment failure), teams must reallocate funds live.</div>
+        <div><span class="tag tag-free">100% free</span><span class="tag tag-browser">browser</span><span class="tag tag-collab">real-time collab</span></div>
+        <div class="lesson-tie"><strong>Best for:</strong> Lunar expenditure tracking — direct tie-in to App II budget tracker lesson</div>
+        <a class="tool-link" href="https://sheets.google.com" target="_blank">sheets.google.com →</a>
+      </div>
+    </div>
+
+    <div class="tool-card" onclick="this.classList.toggle('open')">
+      <div class="tool-top">
+        <div class="tool-icon ic-pink">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 14 Q4 4 9 4 Q14 4 14 9 Q14 14 9 14 Q6 14 4 14Z" stroke="#993556" stroke-width="1" fill="#FBEAF0"/><path d="M7 9 L9 11 L12 7" stroke="#993556" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        </div>
+        <div class="tool-info">
+          <div class="tool-name">NASA Lunar Phases Simulation</div>
+          <div class="tool-tagline">Interactive Moon phase explorer</div>
+        </div>
+      </div>
+      <div class="tool-detail">
+        <div class="detail-item"><strong>What it does:</strong> Official NASA browser simulation of lunar phases — students control the Moon's position, see what Earth observers see vs. what's actually lit. Includes a Spanish version and student worksheets.</div>
+        <div class="detail-item"><strong>Lesson use:</strong> Pre-mission briefing — "when is the best phase to launch so we have sunlight on the surface?" Students must justify their launch window.</div>
+        <div><span class="tag tag-free">100% free</span><span class="tag tag-browser">browser</span><span class="tag tag-nasa">NASA official</span></div>
+        <div class="lesson-tie"><strong>Best for:</strong> Science context-setting before the expenditure planning session</div>
+        <a class="tool-link" href="https://www.nasa.gov/stem-content/lunar-phases-simulation/" target="_blank">nasa.gov/lunar-phases →</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section">
+  <span class="phase-label pl-ethics">Phase D — Ethics & AI Layer</span>
+  <p class="section-title">AI + ethical decision-making</p>
+  <div class="tools-grid">
+
+    <div class="tool-card" onclick="this.classList.toggle('open')">
+      <div class="tool-top">
+        <div class="tool-icon ic-blue">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="7" r="3.5" stroke="#185FA5" stroke-width="1.2"/><path d="M3 16 Q3 11 9 11 Q15 11 15 16" stroke="#185FA5" stroke-width="1.2" stroke-linecap="round" fill="none"/></svg>
+        </div>
+        <div class="tool-info">
+          <div class="tool-name">Claude (AI mission advisor)</div>
+          <div class="tool-tagline">AI co-planner — with guardrails</div>
+        </div>
+      </div>
+      <div class="tool-detail">
+        <div class="detail-item"><strong>What it does:</strong> Students use Claude (or Google AI Studio) as a mission planning consultant. Ask it to estimate costs, suggest crew roles, write a risk assessment — then fact-check its answers against Moon Trek data.</div>
+        <div class="detail-item"><strong>Lesson use:</strong> "AI says your mission will cost $2B. Moon Trek data suggests $4B. Who's right? Why?" — builds critical AI literacy around output verification. The code-edit moment: students edit the system prompt to make the AI a more cautious advisor.</div>
+        <div><span class="tag tag-free">free tier</span><span class="tag tag-browser">browser</span></div>
+        <div class="lesson-tie"><strong>Best for:</strong> Ethics lesson 1.2 — AI makes mistakes, you verify</div>
+        <a class="tool-link" href="https://claude.ai" target="_blank">claude.ai →</a>
+      </div>
+    </div>
+
+    <div class="tool-card" onclick="this.classList.toggle('open')">
+      <div class="tool-top">
+        <div class="tool-icon ic-purple">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 15 L9 3 L15 15Z" stroke="#534AB7" stroke-width="1.2" fill="#EEEDFE"/><line x1="9" y1="9" x2="9" y2="12" stroke="#534AB7" stroke-width="1.2" stroke-linecap="round"/><circle cx="9" cy="13.5" r="0.7" fill="#534AB7"/></svg>
+        </div>
+        <div class="tool-info">
+          <div class="tool-name">Moral Machine (moralmachine.net)</div>
+          <div class="tool-tagline">Ethical dilemmas in space</div>
+        </div>
+      </div>
+      <div class="tool-detail">
+        <div class="detail-item"><strong>What it does:</strong> The same Moral Machine from lesson 1.2 — repurposed for space. Instructor creates custom lunar dilemmas: "life support failing — save the scientist or the pilot?" Students vote, compare, discuss.</div>
+        <div class="detail-item"><strong>Lesson use:</strong> "Your AI autopilot must make a decision. You wrote its rules. What did you actually program it to value?" — direct tie to the ethical safety lesson.</div>
+        <div><span class="tag tag-free">100% free</span><span class="tag tag-browser">browser</span></div>
+        <div class="lesson-tie"><strong>Best for:</strong> Ethics session — what values does your mission AI have?</div>
+        <a class="tool-link" href="https://www.moralmachine.net/" target="_blank">moralmachine.net →</a>
+      </div>
+    </div>
+
+    <div class="tool-card" onclick="this.classList.toggle('open')">
+      <div class="tool-top">
+        <div class="tool-icon ic-green">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="6" width="14" height="9" rx="2" stroke="#3B6D11" stroke-width="1.1"/><path d="M6 6 V4 Q6 2 9 2 Q12 2 12 4 V6" stroke="#3B6D11" stroke-width="1.1" fill="none"/><circle cx="9" cy="10.5" r="1.5" fill="#3B6D11" opacity=".5"/></svg>
+        </div>
+        <div class="tool-info">
+          <div class="tool-name">Google AI Studio</div>
+          <div class="tool-tagline">Build your own mission chatbot</div>
+        </div>
+      </div>
+      <div class="tool-detail">
+        <div class="detail-item"><strong>What it does:</strong> Free browser tool by Google to prototype AI chatbots with a system prompt. Students build a "Mission Control AI" that answers crew questions — they must write, test, and patch its system prompt.</div>
+        <div class="detail-item"><strong>Lesson use:</strong> Groups build competing Mission Control bots. Other groups try to confuse or manipulate their opponent's bot (prompt injection challenge). Then patch and re-test.</div>
+        <div><span class="tag tag-free">free tier</span><span class="tag tag-browser">browser</span></div>
+        <div class="lesson-tie"><strong>Best for:</strong> Chatbot II lesson — customer support simulator repurposed as Mission Control</div>
+        <a class="tool-link" href="https://aistudio.google.com/" target="_blank">aistudio.google.com →</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</div>
